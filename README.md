@@ -2,6 +2,10 @@
 
 A Streamlit application that uses LangChain, Groq, and Pydantic to evaluate how a student's skills and experience align with a preferred job role. It highlights evidence-backed strengths, identifies skill gaps, and provides a learning roadmap and interview practice.
 
+## Live Demo
+
+[Open the Student Career & Placement Readiness Analyzer](https://student-career-analyzer.streamlit.app/)
+
 ## Application screens
 
 | Screen | What it shows |
